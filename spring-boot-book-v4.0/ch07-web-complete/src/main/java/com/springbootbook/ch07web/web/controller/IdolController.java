@@ -27,7 +27,7 @@ public class IdolController {
     }
 
     @GetMapping("/idol")
-    public String searchByName(@RequestParam(defaultValue = "") String keyword,  Model model) {
+    public String searchByName(@RequestParam(defaultValue = "") String keyword, Model model) {
         List<Idol> idolList = idolService.findByNameOrderById(keyword);
         model.addAttribute("idolList", idolList);
         return "idol/index";

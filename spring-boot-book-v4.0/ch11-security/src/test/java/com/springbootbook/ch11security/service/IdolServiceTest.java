@@ -42,8 +42,8 @@ public class IdolServiceTest {
 
         @Test
         @DisplayName("存在しないIDを指定すると、空のOptionalが返る")
-        void doesNotExists() {
-            Optional<Object> expected = Optional.empty();
+        void doesNotExist() {
+            Optional<Idol> expected = Optional.empty();
             doReturn(expected).when(idolRepository).selectById(anyInt());
             Optional<Idol> actual = idolService.findById(1);
             assertEquals(expected, actual);
@@ -54,7 +54,7 @@ public class IdolServiceTest {
     @DisplayName("findByNameOrderById()")
     class FindByNameOrderByIdTest {
         @Test
-        @DisplayName("名前に存在するキーワードを指定すると、該当するアイドルを全て取得できる")
+        @DisplayName("名前に存在するキーワードを指定すると、該当するアイドルをすべて取得できる")
         void exists() {
             List<Idol> expected = List.of(
                     new Idol(1, "ふじの　もも", LocalDate.of(2001, 1, 1), BloodType.A),
@@ -111,7 +111,7 @@ public class IdolServiceTest {
     @DisplayName("join()")
     class JoinTest {
         @Test
-        @DisplayName("アイドルを1件追加できる")
+        @DisplayName("アイドルを1件加入できる")
         void success() {
             Idol expected = new Idol(6, "ひらい　りか", LocalDate.of(2006, 6, 6), BloodType.A);
             doReturn(expected).when(idolRepository).insert(any());
@@ -144,7 +144,7 @@ public class IdolServiceTest {
     @DisplayName("graduate()")
     class GraduateTest {
         @Test
-        @DisplayName("存在するIDを指定すると、既存のアイドルを1件削除できる")
+        @DisplayName("存在するIDを指定すると、既存のアイドルを1件卒業できる")
         void exists() {
             doReturn(1).when(idolRepository).delete(anyInt());
             int actual = idolService.graduate(1);
@@ -152,8 +152,8 @@ public class IdolServiceTest {
         }
 
         @Test
-        @DisplayName("存在しないIDを指定すると、削除件数は0になる")
-        void doesNotExists() {
+        @DisplayName("存在しないIDを指定すると、卒業件数は0になる")
+        void doesNotExist() {
             doReturn(0).when(idolRepository).delete(anyInt());
             int actual = idolService.graduate(999);
             assertEquals(0, actual);

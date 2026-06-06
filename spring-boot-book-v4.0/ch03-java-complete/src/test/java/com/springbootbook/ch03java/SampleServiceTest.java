@@ -32,7 +32,7 @@ public class SampleServiceTest {
         }
 
         @Test
-        @DisplayName("SampleRepositoryで例外が発生したらRuntimeExceptionがスローされる")
+        @DisplayName("SampleRepositoryで例外が発生したらSampleExceptionがスローされる")
         void exception() {
             doThrow(new IllegalArgumentException()).when(sampleRepository).findByKeyword(anyString());
             assertThrows(SampleException.class, () -> sampleService.execute("キーワード"));

@@ -51,7 +51,7 @@ public class IdolRepositoryTest {
     @DisplayName("selectByNameOrderById()")
     class SelectByNameOrderByIdTest {
         @Test
-        @DisplayName("名前に存在するキーワードを指定すると、該当するアイドルを全て取得できる")
+        @DisplayName("名前に存在するキーワードを指定すると、該当するアイドルをすべて取得できる")
         void exists() {
             List<Idol> actual = idolRepository.selectByNameOrderById("も");
             // 検索結果が想定通りか確認

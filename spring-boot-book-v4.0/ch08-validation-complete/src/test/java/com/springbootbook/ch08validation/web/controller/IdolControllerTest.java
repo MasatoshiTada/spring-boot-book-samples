@@ -76,7 +76,7 @@ public class IdolControllerTest {
     @DisplayName("新規加入の実行")
     class JoinTest {
         @Test
-        @DisplayName("正しい加入アイドルの情報を入力をすると、アイドル一覧画面にリダイレクトする")
+        @DisplayName("正しい加入アイドルの情報を入力すると、アイドル一覧画面にリダイレクトする")
         void redirectToIndex() throws Exception {
             mvc.perform(post("/idol/join")
                     .param("name", "１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２")
@@ -115,7 +115,6 @@ public class IdolControllerTest {
         @Test
         @DisplayName("修正画面にアクセスすると200 OK")
         void fixMain() throws Exception {
-            doReturn(true).when(idolService).exists(anyInt());
             doReturn(Optional.of(new Idol(1, "ダミー", LocalDate.of(2001, 1, 1), BloodType.A))).when(idolService).findById(anyInt());
             mvc.perform(get("/idol/1"))
                     .andExpect(status().isOk())
@@ -125,7 +124,7 @@ public class IdolControllerTest {
         @Test
         @DisplayName("存在しないIDを指定して修正画面にアクセスすると、エラー画面に遷移する")
         void doesNotExistMain() throws Exception {
-            doReturn(false).when(idolService).exists(anyInt());
+            doReturn(Optional.empty()).when(idolService).findById(anyInt());
             mvc.perform(get("/idol/999"))
                     .andExpect(status().isOk())
                     .andExpect(view().name("error"));
@@ -136,7 +135,7 @@ public class IdolControllerTest {
     @DisplayName("修正の実行")
     class FixTest {
         @Test
-        @DisplayName("正しいアイドルの情報を入力をすると、アイドル一覧画面にリダイレクトする")
+        @DisplayName("正しいアイドルの情報を入力すると、アイドル一覧画面にリダイレクトする")
         void redirectToIndex() throws Exception {
             doReturn(true).when(idolService).exists(anyInt());
             mvc.perform(post("/idol/1")

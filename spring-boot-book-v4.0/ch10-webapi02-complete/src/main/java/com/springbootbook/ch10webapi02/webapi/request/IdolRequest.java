@@ -14,7 +14,7 @@ public record IdolRequest(
         @Length(min = 1, max = 32, message = "{IdolRequest.name.Length}")
         String name,
         @NotNull(message = "{IdolRequest.birthday.NotNull}")
-        @Past(message =  "{IdolRequest.birthday.Past}")
+        @Past(message = "{IdolRequest.birthday.Past}")
         LocalDate birthday,
         @NotNull(message = "{IdolRequest.bloodType.NotNull}")
         BloodType bloodType
