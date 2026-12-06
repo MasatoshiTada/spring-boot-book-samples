@@ -38,6 +38,5 @@
         <module>ch10-webapi02-complete</module>
         <module>ch11-security</module>
         <module>ch11-security-complete</module>
-        <module>words-counter</module>
     </modules>
 </project>
