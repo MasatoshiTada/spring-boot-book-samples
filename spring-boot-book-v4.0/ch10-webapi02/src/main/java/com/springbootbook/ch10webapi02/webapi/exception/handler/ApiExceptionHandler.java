@@ -28,4 +28,6 @@ public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
         return ResponseEntity.status(status).body(problemDetail);
     }
 
+    // TODO-10-04: バリデーションエラー時の例外ハンドラーメソッドを追加する
+
 }

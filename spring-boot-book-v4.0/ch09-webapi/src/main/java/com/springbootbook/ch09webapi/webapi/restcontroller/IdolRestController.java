@@ -13,6 +13,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 import java.util.Optional;
 
+// TODO-09-05: RESTコントローラークラスを作成する
 public class IdolRestController {
 
 }

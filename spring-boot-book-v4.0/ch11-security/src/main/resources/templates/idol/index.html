@@ -33,8 +33,9 @@
                 <td th:text="*{bloodType}">A</td>
                 <td><a href="fix.html" th:href="@{'/idol/' + *{id}}">修正</a></td>
                 <td>
+                    <!--/* TODO-11-14: MANAGERロールのみ卒業ボタンを表示する */-->
                     <form method="post" action="index.html" th:action="@{'/idol/graduate/' + *{id}}"
-                          sec:authorize="hasRole('MANAGER')">
+                          >
                         <button>卒業</button>
                     </form>
                 </td>

@@ -42,4 +42,7 @@ public class IdolController {
         idolService.graduate(id);
         return "redirect:/";
     }
+
+    // TODO-08-06: コントローラーメソッドを追加する
+
 }

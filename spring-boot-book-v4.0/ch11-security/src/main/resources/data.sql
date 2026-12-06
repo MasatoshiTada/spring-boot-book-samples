@@ -5,6 +5,7 @@ VALUES ('ふじの　もも', '2001-01-01', 'A'),
        ('うえだ　ひなこ', '2004-04-05', 'AB'),
        ('しょうじ　いおり', '2005-05-05', 'UNKNOWN');
 
+-- TODO-11-03: ユーザー情報を確認する（変更の必要なし）
 -- passwordは"operator"
 INSERT INTO system_operator(email, name, role, password)
 VALUES ('operator@idol.com', 'オペレーター', 'ROLE_OPERATOR', '$2a$10$wjCrj14XAZ6qze0rFAGCZO16WXOXE55anHjVEvDfwS9rd0aEA.81.');

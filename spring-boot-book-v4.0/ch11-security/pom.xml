@@ -14,6 +14,7 @@
     <properties>
         <java.version>25</java.version>
     </properties>
+    <!-- TODO-11-01: 依存性を確認する（変更の必要なし） -->
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>

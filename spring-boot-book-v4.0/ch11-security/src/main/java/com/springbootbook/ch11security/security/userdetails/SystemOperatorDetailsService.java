@@ -9,6 +9,7 @@ import org.springframework.stereotype.Component;
 
 import java.util.Optional;
 
+// TODO-11-10: UserDetailsService実装クラスを作成
 public class SystemOperatorDetailsService {
 
 }

@@ -18,6 +18,7 @@ import java.util.Optional;
 
 import static org.mockito.Mockito.*;
 
+// TODO-09-07: サービスクラスをモックして、RESTコントローラークラスをテストする
 public class IdolRestControllerTest {
 
 }

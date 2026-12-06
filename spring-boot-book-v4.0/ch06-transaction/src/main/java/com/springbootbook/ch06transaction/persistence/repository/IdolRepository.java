@@ -9,6 +9,7 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 import java.util.Optional;
 
+// TODO-06-02: リポジトリークラスを確認する（変更の必要なし）
 @Repository
 public class IdolRepository {
     private final JdbcClient jdbcClient;

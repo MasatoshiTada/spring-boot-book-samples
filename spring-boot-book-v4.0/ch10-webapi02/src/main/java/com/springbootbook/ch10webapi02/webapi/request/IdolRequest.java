@@ -9,6 +9,7 @@ import org.hibernate.validator.constraints.Length;
 
 import java.time.LocalDate;
 
+// TODO-10-01: リクエストクラスを作成する
 public record IdolRequest(
 
 ) {

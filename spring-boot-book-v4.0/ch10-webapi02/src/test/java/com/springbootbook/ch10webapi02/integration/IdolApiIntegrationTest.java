@@ -78,4 +78,6 @@ public class IdolApiIntegrationTest {
         }
     }
 
+    // TODO-10-06: 結合テストを追加する
+    
 }

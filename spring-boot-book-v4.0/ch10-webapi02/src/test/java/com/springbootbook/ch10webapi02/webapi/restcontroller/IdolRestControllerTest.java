@@ -147,4 +147,6 @@ public class IdolRestControllerTest {
         }
     }
 
+    // TODO-10-05: RESTコントローラーメソッドのテストを追加する
+
 }

@@ -1,3 +1,4 @@
+-- TODO-05-04: サンプルデータを確認する（変更の必要なし）
 INSERT INTO idol(name, birthday, blood_type)
 VALUES ('ふじの　もも', '2001-01-01', 'A'),
        ('とうの　りんか', '2002-02-02', 'B'),

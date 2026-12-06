@@ -8,6 +8,7 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 import java.util.Optional;
 
+// TODO-07-02: サービスクラスを確認する（変更の必要なし）
 @Service
 public class IdolService {
     private final IdolRepository idolRepository;

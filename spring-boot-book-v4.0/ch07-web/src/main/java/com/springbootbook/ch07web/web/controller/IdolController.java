@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 
 import java.util.List;
 
+// TODO-07-04: コントローラークラスを作成する
 public class IdolController {
 
 }

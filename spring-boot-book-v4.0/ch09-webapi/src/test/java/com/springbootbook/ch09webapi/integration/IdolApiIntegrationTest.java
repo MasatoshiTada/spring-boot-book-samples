@@ -10,6 +10,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.jdbc.Sql;
 import org.springframework.test.web.servlet.client.RestTestClient;
 
+// TODO-09-08: 結合テストを作成する
 public class IdolApiIntegrationTest {
 
 }

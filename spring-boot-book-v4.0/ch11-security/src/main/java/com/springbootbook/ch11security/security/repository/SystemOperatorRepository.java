@@ -7,6 +7,7 @@ import org.springframework.stereotype.Repository;
 
 import java.util.Optional;
 
+// TODO-11-07: ユーザーを検索するリポジトリークラスを作成する
 public class SystemOperatorRepository {
 
 }

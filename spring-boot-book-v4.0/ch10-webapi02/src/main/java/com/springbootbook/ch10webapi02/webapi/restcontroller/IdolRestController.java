@@ -47,4 +47,6 @@ public class IdolRestController {
         return idolResponseList;
     }
 
+    // TODO-10-03: RESTコントローラーメソッドを追加する
+
 }

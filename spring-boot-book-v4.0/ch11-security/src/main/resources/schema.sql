@@ -11,6 +11,7 @@ CREATE TABLE idol(
     blood_type VARCHAR(7) NOT NULL
 );
 
+-- TODO-11-02: ユーザー情報テーブルの定義を確認する（変更の必要なし）
 CREATE TABLE system_operator(
     email VARCHAR(64) PRIMARY KEY,
     name VARCHAR(64) NOT NULL,

@@ -10,6 +10,7 @@ import org.springframework.web.servlet.mvc.method.annotation.ResponseEntityExcep
 
 import java.net.URI;
 
+// TODO-09-06: 例外ハンドラークラスを作成する
 public class ApiExceptionHandler {
 
 }

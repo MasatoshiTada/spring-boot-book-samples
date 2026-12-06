@@ -9,6 +9,7 @@ import org.hibernate.validator.constraints.Length;
 
 import java.time.LocalDate;
 
+// TODO-08-02: フォームクラスを作成し、制約アノテーションを付加する
 public record IdolForm(
 
 ) {

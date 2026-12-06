@@ -8,6 +8,7 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 import java.util.Optional;
 
+// TODO-06-04: サービスクラスを作成する
 public class IdolService {
 
 }

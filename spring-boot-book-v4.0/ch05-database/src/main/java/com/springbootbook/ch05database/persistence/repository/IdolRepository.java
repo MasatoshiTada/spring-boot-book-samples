@@ -9,6 +9,7 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 import java.util.Optional;
 
+// TODO-05-06: リポジトリークラスを作成する
 public class IdolRepository {
 
 }

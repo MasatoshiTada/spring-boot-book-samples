@@ -6,21 +6,22 @@
     <title>アイドル管理アプリ</title>
 </head>
 <body>
+    <!--/* TODO-11-12: ログイン画面を作成 */-->
     <h1>ログイン画面</h1>
-    <p th:if="${param.error}" class="error">ユーザー名またはパスワードが違います。</p>
-    <form method="post" action="idol/index.html" th:action="@{/login}">
+    <p  class="error">ユーザー名またはパスワードが違います。</p>
+    <form method="post" action="idol/index.html" >
         <table>
             <tbody>
                 <tr>
                     <th>メールアドレス</th>
                     <td>
-                        <input type="text" name="username">
+                        <input type="text" name="">
                     </td>
                 </tr>
                 <tr>
                     <th>パスワード</th>
                     <td>
-                        <input type="password" name="password">
+                        <input type="password" name="">
                     </td>
                 </tr>
             </tbody>

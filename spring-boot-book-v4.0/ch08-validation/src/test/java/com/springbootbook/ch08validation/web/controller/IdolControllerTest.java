@@ -72,4 +72,7 @@ public class IdolControllerTest {
                     .andExpect(redirectedUrl("/"));
         }
     }
+
+    // TODO-08-10: コントローラークラスの単体テストを追加する
+
 }

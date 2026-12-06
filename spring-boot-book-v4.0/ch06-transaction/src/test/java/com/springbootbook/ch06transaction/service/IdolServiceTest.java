@@ -15,6 +15,7 @@ import java.util.Optional;
 import static org.mockito.Mockito.*;
 import static org.junit.jupiter.api.Assertions.*;
 
+// TODO-06-05: リポジトリークラスをモックして、サービスクラスをテストする
 public class IdolServiceTest {
 
 }

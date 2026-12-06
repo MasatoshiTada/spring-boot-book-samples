@@ -11,6 +11,7 @@ import java.util.Optional;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+// TODO-11-08: ユーザーを検索するリポジトリークラスをテストする
 public class SystemOperatorRepositoryTest {
 
 }
