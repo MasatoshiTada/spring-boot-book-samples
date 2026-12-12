@@ -17,7 +17,7 @@ import java.util.Optional;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-// TODO-05-07: リポジトリークラスをテストする
+// TODO-05-08: リポジトリークラスをテストする
 public class IdolRepositoryTest {
 
 }
